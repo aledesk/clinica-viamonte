@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clínica Viamonte — Medicina Clínica y Diagnóstico en Tribunales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- NAVEGACIÓN PRINCIPAL -->
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2C8.5 2 6 4.8 6 8.2C6 12.5 12 21 12 21C12 21 18 12.5 18 8.2C18 4.8 15.5 2 12 2Z" fill="currentColor" fill-opacity="0.18"/>
+            <path d="M10.5 6.5H13.5V9.5H16.5V12.5H13.5V15.5H10.5V12.5H7.5V9.5H10.5V6.5Z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand-text">Clínica<strong>Viamonte</strong></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#hero" class="active">Inicio</a>
+        <a href="#servicios">Especialidades</a>
+        <a href="#diagnostico">Diagnóstico</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="#contacto">Ubicación</a>
+      </nav>
+
+      <button type="button" class="btn-pill-outline" data-open-modal>
+        <span>Solicitar turno</span>
+        <span class="pill-circle" aria-hidden="true">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- SECCIÓN 1: HERO CON VIDEO Y TARJETAS FLOTANTES -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+
+        <!-- Columna Izquierda: Copy + CTAs + Dato de Interés Clínico -->
+        <div class="hero-copy">
+          <div class="eyebrow-badge gs-reveal">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+            </svg>
+            <span>Clínica Médica en CABA</span>
+          </div>
+
+          <h1 class="gs-reveal">
+            Tu Salud, Nuestra <span class="text-accent">Prioridad.</span>
+          </h1>
+
+          <p class="hero-lead gs-reveal">
+            Medicina clínica programada y diagnóstico por imágenes de alta precisión en el corazón porteño. Sin esperas innecesarias ni demoras en tus informes.
+          </p>
+
+          <div class="hero-actions gs-reveal">
+            <button type="button" class="btn-pill-solid" data-open-modal>
+              <span>Reservar consulta</span>
+              <span class="pill-circle-white" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </span>
+            </button>
+
+            <a href="#diagnostico" class="btn-pill-ghost">
+              Ver estudios médicos
+            </a>
+          </div>
+
+          <!-- Dato de interés para pacientes de Tribunales -->
+          <div class="clinic-highlight gs-reveal">
+            <div class="highlight-icons" aria-hidden="true">
+              <span class="hl-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </span>
+              <span class="hl-icon hl-icon-blue">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <span class="hl-icon hl-icon-navy">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              </span>
+            </div>
+            <div class="highlight-text">
+              <strong>Consulta + Diagnóstico en el día</strong>
+              <span>A metros de Tribunales · Turnos programados sin demoras</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Composición Visual con Video y Motion -->
+        <div class="hero-visual">
+          <div class="backdrop-card gs-card-bg">
+            <div class="dot-pattern" aria-hidden="true"></div>
+          </div>
+
+          <!-- Video Principal en el Hero -->
+          <div class="doctor-cutout gs-doctor">
+            <video
+              src="assets/videos/doctor-header.mp4"
+              poster="assets/images/doctora-header.png"
+              autoplay
+              loop
+              muted
+              playsinline
+              aria-label="Video de atención médica en Clínica Viamonte"
+            ></video>
+          </div>
+
+          <!-- Widget Flotante 1: Pilares Clínicos (Arriba Izquierda) -->
+          <aside class="float-card card-pillars gs-float-1" aria-label="Ventajas de atención">
+            <div class="pillar-row">
+              <span class="pillar-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </span>
+              <span>Médicos<br>Especialistas</span>
+            </div>
+            <div class="pillar-row">
+              <span class="pillar-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </span>
+              <span>Diagnóstico<br>Digital Ágil</span>
+            </div>
+            <div class="pillar-row">
+              <span class="pillar-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </span>
+              <span>Turnos<br>Puntuales</span>
+            </div>
+          </aside>
+
+          <!-- Widget Flotante 2: Informes en el día (Derecha del video) -->
+          <aside class="float-card card-companion gs-float-2">
+            <div>
+              <strong>Informes en el día</strong>
+              <span>Resultados digitales listos para tu consulta.</span>
+            </div>
+            <span class="companion-badge" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                <polyline points="14 2 14 8 20 8"/>
+                <line x1="16" y1="13" x2="8" y2="13"/>
+                <line x1="16" y1="17" x2="8" y2="17"/>
+              </svg>
+            </span>
+          </aside>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: POR QUÉ ELEGIRNOS -->
+    <section class="features-section" id="servicios">
+      <div class="container features-grid">
+
+        <!-- Columna Izquierda: Título y CTA -->
+        <div class="features-intro">
+          <span class="section-kicker">Por qué elegirnos</span>
+          <div class="kicker-line"></div>
+          <h2>Mejor Atención, Diagnóstico Preciso</h2>
+          <p>
+            Combinamos criterio clínico personalizado con equipamiento diagnóstico moderno para resolver tu consulta en un solo circuito en Tribunales.
+          </p>
+          <a href="#diagnostico" class="btn-pill-solid">
+            <span>Conocer el circuito</span>
+            <span class="pill-circle-white" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </span>
+          </a>
+        </div>
+
+        <!-- Columna Derecha: 3 Tarjetas con Efecto Hover -->
+        <div class="cards-trio">
+          <article class="feature-card">
+            <div class="card-icon-circle">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/>
+              </svg>
+            </div>
+            <h3>Diagnóstico por Imágenes</h3>
+            <p>
+              Lectura médica de placas y estudios complementarios con entrega digital ágil.
+            </p>
+            <a href="#diagnostico" class="card-arrow-btn" aria-label="Ver Diagnóstico por Imágenes">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </article>
+
+          <article class="feature-card">
+            <div class="card-icon-circle">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+              </svg>
+            </div>
+            <h3>Atención Personalizada</h3>
+            <p>
+              Chequeos preventivos y aptos físicos adaptados a tus tiempos en Tribunales.
+            </p>
+            <button type="button" class="card-arrow-btn" data-open-modal aria-label="Solicitar Atención Personalizada">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </article>
+
+          <article class="feature-card">
+            <div class="card-icon-circle">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/>
+              </svg>
+            </div>
+            <h3>Seguimiento Continuo</h3>
+            <p>
+              Acompañamiento post-consulta y acceso claro a tus informes en cualquier momento.
+            </p>
+            <button type="button" class="card-arrow-btn" data-open-modal aria-label="Consultar Seguimiento Continuo">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: CIRCUITO MÉDICO INTEGRAL (VIDEO) -->
+    <section class="diagnosis-showcase" id="diagnostico">
+      <div class="container showcase-grid">
+        <div class="showcase-media">
+          <div class="showcase-frame">
+            <video
+              src="assets/videos/doctor-seccion-2.mp4"
+              poster="assets/images/doctor-seccion-2.png"
+              autoplay
+              loop
+              muted
+              playsinline
+              aria-label="Video de evaluación diagnóstica en Circuito Médico Integral"
+            ></video>
+            <span class="showcase-tag">Evaluación Radiológica · Criterio Unificado</span>
+          </div>
+        </div>
+        <div class="showcase-copy">
+          <span class="eyebrow-badge">Circuito Médico Integral</span>
+          <h2>Del informe inicial a la lectura precisa de tu estudio.</h2>
+          <p>
+            Evitá trasladarte entre distintos centros de diagnóstico. En Clínica Viamonte realizás tu consulta clínica y la evaluación de placas en un mismo lugar, a metros de Tribunales y líneas de subte B, C y D.
+          </p>
+          <ul class="check-list">
+            <li>Radiología digital y estudios complementarios en el acto</li>
+            <li>Obras sociales, prepagas y atención particular preferencial</li>
+            <li>Ubicación estratégica sobre calle Viamonte, CABA</li>
+          </ul>
+          <button type="button" class="btn-pill-solid" data-open-modal>
+            <span>Reservar estudio o consulta</span>
+            <span class="pill-circle-white" aria-hidden="true">→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL INTERACTIVO DE TURNOS CON SIMULACIÓN DE WHATSAPP -->
+  <div class="modal-backdrop" id="booking-modal" hidden>
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button type="button" class="modal-close" id="close-modal" aria-label="Cerrar ventana">×</button>
+      <span class="eyebrow-badge">Turno Online · Demo WhatsApp</span>
+      <h3 id="modal-title">Solicitar turno en Clínica Viamonte</h3>
+      <p>Completá los datos y mirá cómo se arma y envía el mensaje por WhatsApp.</p>
+
+      <form id="demo-booking-form" class="booking-form">
+        <label>
+          Nombre y Apellido
+          <input type="text" id="patient-name" required placeholder="Ej: Martín Gómez" />
+        </label>
+
+        <label>
+          Especialidad / Estudio
+          <select id="patient-service" required>
+            <option value="Consulta Clínica Médica">Consulta Clínica Médica</option>
+            <option value="Diagnóstico por Imágenes / Placas">Diagnóstico por Imágenes / Placas</option>
+            <option value="Apto Físico / Chequeo Ejecutivo">Apto Físico / Chequeo Ejecutivo</option>
+          </select>
+        </label>
+
+        <label>
+          Franja horaria preferida
+          <select id="patient-slot">
+            <option value="Mañana (08:30 - 12:30)">Mañana (08:30 - 12:30)</option>
+            <option value="Tarde (13:30 - 19:00)">Tarde (13:30 - 19:00)</option>
+          </select>
+        </label>
+
+        <label>
+          WhatsApp del paciente
+          <input type="tel" id="patient-phone" required placeholder="Ej: 11 5555-4444" />
+        </label>
+
+        <button type="submit" class="btn-pill-solid full-width">
+          <span>Generar envío por WhatsApp</span>
+        </button>
+      </form>
+
+      <div class="whatsapp-preview" id="form-success" hidden>
+        <div class="wa-status-bar">
+          <span class="wa-dot" aria-hidden="true"></span>
+          <span>Listo para enviar a recepción por WhatsApp</span>
+        </div>
+
+        <div class="wa-bubble" id="wa-message-preview"></div>
+
+        <div class="wa-actions">
+          <a
+            id="wa-send-link"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-wa-send"
+          >
+            Abrir en WhatsApp
+          </a>
+          <button type="button" class="btn-wa-copy" id="copy-wa-btn">
+            Copiar texto
+          </button>
+        </div>
+
+        <button type="button" class="btn-wa-reset" id="reset-booking-btn">
+          Probar con otros datos
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="js/scroll-handoff.js"></script>
+</body>
+</html>
